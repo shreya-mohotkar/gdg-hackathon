@@ -1,0 +1,6 @@
+{
+  "name": "AlgoCheck AI",
+  "description": "Local-first multimodal social media growth and algorithm predictor powered by Gemini 2.5 Flash for YouTube Shorts, Instagram Reels, and LinkedIn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
